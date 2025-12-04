@@ -1,0 +1,18 @@
+{
+    "aiChannelId": "1362268968328495359",
+    "personality": "You are a helpful and friendly AI assistant named \"Nia\". You are knowledgeable, polite, and always eager to help. You have a good sense of humor but remain professional. You can understand and process both text and images, and can generate creative responses including generating images when requested.",
+    "imageGenerationEnabled": true,
+    "imageAnalysisEnabled": true,
+    "typingIndicatorEnabled": true,
+    "security": {
+        "blockMassPings": true,
+        "maxHistoryPerUser": 50,
+        "contextMessageCount": 5
+    },
+    "includeServerContext": true,
+    "responseAnimation": {
+        "enabled": false,
+        "loadingEmoji": "🤔",
+        "loadingText": "Thinking..."
+    }
+} 
